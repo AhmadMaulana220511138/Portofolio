@@ -87,6 +87,8 @@
             overflow: hidden;
         }
 
+        
+
         .hero::before {
             content: "";
             position: absolute;
@@ -393,6 +395,25 @@
             border-top: 1px solid #1f1f22;
         }
 
+        .education-card .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.education-card .project-link:hover {
+    background-color: #333;
+    color: #fff;
+}
+
         /* ===== RESPONSIVE ===== */
         @media (max-width: 991.98px) {
             .hero {
@@ -455,6 +476,8 @@
                 animation-duration: .01ms !important;
             }
         }
+
+        
     </style>
 </head>
 
@@ -489,7 +512,7 @@
         <i class="bi bi-arrow-up-right"></i>
     </a>
 
-    <a href="assets/CV Ahmad Maulana Fiks.pdf"
+    <a href="assets/CV Ahmad Maulana.pdf"
        class="btn-line"
        target="_blank"
        rel="noopener noreferrer">
@@ -533,7 +556,7 @@
             <div class="row justify-content-center">
                 <div class="col-lg-9 text-center">
                     <p class="about-text">
-                        Saya adalah mahasiswa Teknik Informatika yang tertarik pada
+                        Saya Lulusan S1 Teknik Informatika yang tertarik pada
                         pengembangan aplikasi berbasis web dan teknologi digital.
                         Saya memiliki keterampilan dalam menggunakan Laravel, PHP,
                         HTML, CSS, Bootstrap, serta MySQL untuk membangun aplikasi web.
@@ -550,6 +573,7 @@
 
     
 <!-- EDUCATION -->
+
 <section id="education">
     <div class="container">
 
@@ -583,6 +607,15 @@
                         Menyelesaikan pendidikan pada tahun 2022.
                     </p>
 
+                    <a href="assets/IJASAH SMA.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                        Lihat Ijazah
+                        <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+
                 </div>
             </div>
 
@@ -606,12 +639,22 @@
                         pada tahun 2026.
                     </p>
 
+                    <a href="assets/Ijasah S1.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                        Lihat Ijazah
+                        <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+
                 </div>
             </div>
 
         </div>
     </div>
 </section>
+
 
 
 
@@ -751,20 +794,6 @@
                     </div>
                 </div>
     
-                <!-- PROBLEM SOLVING -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="bi bi-lightbulb"></i>
-                        </div>
-                        <h5>Problem Solving</h5>
-                        <p>
-                            Mampu menganalisis permasalahan,
-                            mengidentifikasi kebutuhan, dan mencari
-                            solusi yang sesuai dalam menyelesaikan tugas.
-                        </p>
-                    </div>
-                </div>
     
             </div>
         </div>
